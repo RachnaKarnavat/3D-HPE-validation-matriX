@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this matrix, please cite the accompanying paper."
+title: "3D human pose estimation: domain validation matrix"
+type: dataset
+authors:
+  - family-names: Karnavat
+    given-names: Rachna A.
+  - family-names: Kulkarni
+    given-names: Anagha R.
+license: CC-BY-4.0
+date-released: 2026-12-15
+preferred-citation:
+  type: conference-paper
+  title: "Cross-Domain 3D Human Pose Estimation: A Structured Review of Architectures and Application Validation Gaps (2021-2026)"
+  authors:
+    - family-names: Karnavat
+      given-names: Rachna A.
+    - family-names: Kulkarni
+      given-names: Anagha R.
+  collection-title: "ICTCS 2026"
+  year: 2026
