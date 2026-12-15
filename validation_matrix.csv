@@ -1,0 +1,15 @@
+architecture,reference_in_paper,venue_year,h36m_p1_mpjpe_mm_as_reported,HCI,VR_AR,Sports,Healthcare,Surveillance
+VideoPose3D,19,CVPR 2019,46.8,Partial,Gap,Partial,Gap,Partial
+PoseFormer,30,ICCV 2021,44.3,Partial,Gap,Gap,Gap,Gap
+MHFormer,20,CVPR 2022,43.0,Partial,Partial,Gap,Gap,Gap
+MixSTE,40,CVPR 2022,40.9,Gap,Gap,Gap,Gap,Gap
+STCFormer,31,CVPR 2023,40.5,Gap,Gap,Gap,Gap,Gap
+GLA-GCN,27,ICCV 2023,,Gap,Gap,Gap,Gap,Gap
+MotionBERT,21,ICCV 2023,39.2,Partial,Partial,Partial,Partial,Gap
+STGFormer,33,Pattern Recognition 2025,39.6,Gap,Gap,Gap,Gap,Gap
+MotionAGFormer,28,WACV 2024,38.4,Gap,Gap,Gap,Validated,Gap
+SMPLer-X,18,NeurIPS 2023 (Datasets and Benchmarks),,Gap,Validated,Gap,Gap,Gap
+PoseMamba,8,AAAI 2025,38.1,Gap,Gap,Gap,Gap,Gap
+HDiffTG,36,arXiv 2025,,Gap,Gap,Gap,Gap,Gap
+Pose3DM,9,Fractal and Fractional 2025,37.9,Gap,Gap,Gap,Validated,Gap
+MoViD,11,arXiv 2026,,Gap,Partial,Gap,Partial,Validated
